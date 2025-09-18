@@ -1,0 +1,24 @@
+{
+  "name": "klavortex-website",
+  "version": "1.0.0",
+  "description": "Klavortex static website - Refined Today, Revolutionary Tomorrow",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/",
+    "start": "live-server --port=3000 --open=/",
+    "build": "echo 'Static site - no build process needed'"
+  },
+  "keywords": [
+    "klavortex",
+    "startup",
+    "entrepreneurship",
+    "business-marketing",
+    "technology",
+    "creative-media"
+  ],
+  "author": "Klavortex Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
